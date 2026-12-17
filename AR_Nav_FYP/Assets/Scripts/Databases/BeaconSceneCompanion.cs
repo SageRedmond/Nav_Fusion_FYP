@@ -25,6 +25,7 @@ public class BeaconSceneCompanion : MonoBehaviour
     {
         public JSONBeacon[] beacons;
     }
+
     [System.Serializable]
     public class JSONBeacon
     {

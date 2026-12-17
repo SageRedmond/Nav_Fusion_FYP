@@ -9,19 +9,6 @@ coordFileType = "Unity"
 
 NUM_WAYPOINTS = 10
 
-def get3dPointDistance(pose1, pose2) -> float:
-    x = math.pow((pose1[0] - pose2[0]), 2)
-    y = math.pow((pose1[1] - pose2[1]), 2)
-    z = math.pow((pose1[2] - pose2[2]), 2)
-    distance = math.sqrt(x + y + z)
-    return distance
-
-def get2DPointDistance(pose1, pose2) -> float:
-    x = math.pow((pose1[0] - pose2[0]), 2)
-    z = math.pow((pose1[2] - pose2[2]), 2)
-    distance = math.sqrt(x + z)
-    return distance
-
 def getFilePath(fileNamePattern: str, trialNumber = 0) -> str:
     folderPath = os.path.join(os.getcwd(), testRunFolderName)
     pattern = os.path.join(folderPath, fileNamePattern)
